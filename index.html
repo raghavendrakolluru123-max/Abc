@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abc Demo — Task List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">ABC DEMO</p>
+        <h1>Today’s tasks</h1>
+        <p class="subtitle">Keep it small. Finish it one by one.</p>
+      </header>
+
+      <form id="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="Add a new task..." autocomplete="off" required />
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="task-list" aria-live="polite"></ul>
+      <p id="empty-state">No tasks yet. Add your first one!</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
